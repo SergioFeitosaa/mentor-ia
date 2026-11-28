@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="235" viewBox="0 0 940 235" role="img" aria-label="Arquitetura do MentorIA">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#58a6ff"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="940" height="235" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="40" y="38" fill="#7d8590" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="3">ARQUITETURA · VISÃO ALVO</text>
+
+  <!-- Row 1 boxes -->
+  <rect x="40" y="66" width="118" height="48" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="99" y="95" fill="#e6edf3" font-family="Consolas, Menlo, monospace" font-size="14" text-anchor="middle">Cliente</text>
+
+  <line x1="158" y1="90" x2="204" y2="90" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="204" y="66" width="132" height="48" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="270" y="95" fill="#e6edf3" font-family="Consolas, Menlo, monospace" font-size="14" text-anchor="middle">Controller</text>
+
+  <line x1="336" y1="90" x2="382" y2="90" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="382" y="66" width="118" height="48" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="441" y="95" fill="#e6edf3" font-family="Consolas, Menlo, monospace" font-size="14" text-anchor="middle">Service</text>
+
+  <line x1="500" y1="90" x2="546" y2="90" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="546" y="66" width="150" height="48" rx="10" fill="#111d2e" stroke="#58a6ff" stroke-width="2"/>
+  <text x="621" y="95" fill="#79c0ff" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="bold" text-anchor="middle">AiProvider</text>
+
+  <!-- Distributor from AiProvider to options -->
+  <line x1="621" y1="114" x2="621" y2="140" stroke="#58a6ff" stroke-width="2"/>
+  <line x1="460" y1="140" x2="782" y2="140" stroke="#58a6ff" stroke-width="2"/>
+  <line x1="460" y1="140" x2="460" y2="158" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="621" y1="140" x2="621" y2="158" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="782" y1="140" x2="782" y2="158" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Option boxes -->
+  <rect x="390" y="158" width="140" height="42" rx="9" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+  <text x="460" y="184" fill="#7ee787" font-family="Consolas, Menlo, monospace" font-size="13" text-anchor="middle">Stub · dev</text>
+
+  <rect x="551" y="158" width="140" height="42" rx="9" fill="#161b22" stroke="#d29922" stroke-width="1.5"/>
+  <text x="621" y="184" fill="#e3b341" font-family="Consolas, Menlo, monospace" font-size="13" text-anchor="middle">Ollama · local</text>
+
+  <rect x="712" y="158" width="140" height="42" rx="9" fill="#161b22" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="782" y="184" fill="#8b949e" font-family="Consolas, Menlo, monospace" font-size="13" text-anchor="middle">OpenAI · futuro</text>
+
+  <text x="40" y="225" fill="#7d8590" font-family="Consolas, Menlo, monospace" font-size="11.5">Acesso à IA sempre via AiProvider  ·  Repositories → H2 (dev) / PostgreSQL (prod)</text>
+</svg>
