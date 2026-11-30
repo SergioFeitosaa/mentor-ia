@@ -158,9 +158,16 @@ mentor-ia/
 
 ## Documentação
 
-Os documentos de requisitos, casos de uso e user stories estão sendo construídos em `docs/`
-(por ordem: requisitos → casos de uso → user stories → issues). Em breve este README
-apontará para eles.
+A fundação documental do projeto está em [`docs/`](docs/), nesta ordem de leitura:
+
+| Documento | O que contém |
+|---|---|
+| [Project Charter](docs/project-charter.md) | Problema, objetivo, escopo dentro/fora, métricas de sucesso, cronograma (rolling forecast) |
+| [Requisitos](docs/requisitos.md) | RF01–RF23, RNFs e regras de negócio, com rastreabilidade por sprint |
+| [Casos de uso](docs/casos-de-uso.md) | UC01–UC06 com fluxos alternativos — base das user stories |
+| [User stories](docs/user-stories.md) | 15 histórias com aceite Dado/Quando/Então — base das issues |
+
+> A documentação da **API REST** chega com a Sprint 3 (nova seção aqui, possivelmente com Swagger/OpenAPI).
 
 ## Licença
 
